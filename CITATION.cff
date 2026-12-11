@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Benign versus Malignant Lymph Node Classification in Ultrasound Images Using Convolutional Neural Networks"
+abstract: "A CNN classifies LymphUs cervical lymph node ultrasound images as benign or malignant."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/lymph-node-ultrasound-classification"
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - deep-learning
+  - medical-imaging
+  - ultrasound
+  - pytorch

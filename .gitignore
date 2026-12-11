@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+*.zip
+*.bmp
+*.tif
+*.pth
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+.env
