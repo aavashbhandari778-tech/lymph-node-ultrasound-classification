@@ -74,6 +74,7 @@ Figure 1. Training and validation loss and accuracy over 10 epochs (notebook 01,
 ```
 lymph-node-ultrasound-classification/
 ├── README.md
+├── LICENSE
 ├── CITATION.cff
 ├── requirements.txt
 ├── notebooks/
@@ -98,4 +99,4 @@ Aavash Bhandari, AI & Big Data, College of Global AI Convergence, Seoul Christia
 
 ## Licence
 
-No code licence has been added yet. The LymphUs data is licensed CC BY-NC 4.0 by its authors and is not included here.
+The code is released under the [MIT License](LICENSE). The LymphUs data is licensed CC BY-NC 4.0 by its authors and is not included here.
