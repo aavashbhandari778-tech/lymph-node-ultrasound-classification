@@ -15,3 +15,52 @@ keywords:
   - medical-imaging
   - ultrasound
   - pytorch
+references:
+  - type: article
+    title: "LymphUs: A multicenter open-access database of lymph node ultrasound images in patients with papillary thyroid carcinoma for clinical and artificial intelligence research"
+    authors:
+      - family-names: Mohammadi
+        given-names: A.
+      - family-names: Mohebbi
+        given-names: A.
+      - family-names: Mirza-Aghazadeh-Attari
+        given-names: M.
+      - family-names: Mohammadzadeh
+        given-names: S.
+      - family-names: Acharya
+        given-names: U. R.
+      - family-names: Tan
+        given-names: R.-S.
+      - family-names: Salvi
+        given-names: M.
+      - family-names: Hatamikia
+        given-names: S.
+      - family-names: Abbasian Ardakani
+        given-names: A.
+    year: 2026
+    journal: "Data in Brief"
+    volume: 66
+    start: 112694
+    doi: "10.1016/j.dib.2026.112694"
+  - type: article
+    title: "Diagnosis of metastatic lymph nodes in patients with papillary thyroid cancer: A comparative multi-center study of semantic features and deep learning-based models"
+    authors:
+      - family-names: Abbasian Ardakani
+        given-names: A.
+      - family-names: Mohammadi
+        given-names: A.
+      - family-names: Mirza-Aghazadeh-Attari
+        given-names: M.
+      - family-names: Faeghi
+        given-names: F.
+      - family-names: Vogl
+        given-names: T. J.
+      - family-names: Acharya
+        given-names: U. R.
+    year: 2023
+    journal: "Journal of Ultrasound in Medicine"
+    volume: 42
+    issue: 6
+    start: 1211
+    end: 1221
+    doi: "10.1002/jum.16131"
